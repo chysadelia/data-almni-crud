@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-image: url(img/SMK-TELKOM.webp); 
+    background-size: cover; /* Agar gambar menyesuaikan ukuran layar */
+    background-repeat: no-repeat; /* Jangan diulang */
+    background-position: center; /* Posisikan di tengah */
+    background-attachment: fixed; /* Biar tidak ikut scroll */
+    height: 100vh;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgb(245, 246, 245);
+}
+
+table,
+th,
+td {
+    border: 1px solid #0b0b0b;
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+form input,
+form textarea,
+form button {
+    display: block;
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 300px;
+}
+
+input,
+textarea,
+button {
+    justify-content: center;
+    display: flex;
+    margin: 0 auto;
+    width: 50px;
+}
+
+p {
+    text-align: center;
+    font-size: 15px;
+}
